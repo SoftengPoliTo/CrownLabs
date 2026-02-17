@@ -4,5 +4,16 @@
     "workbench.startupEditor": "none",
     "window.menuBarVisibility": "visible",
     "java.project.importHint": false,
-    "redhat.telemetry.enabled": false
+    "redhat.telemetry.enabled": false,
+    "java.configuration.runtimes": [{
+        "name": "JavaSE-25",
+        "path": "/usr/lib/jvm/java-25-amazon-corretto",
+        "default": true
+    }],
+    "java.jdt.ls.java.home": "/usr/lib/jvm/java-25-amazon-corretto",
+    "maven.terminal.useJavaHome": true,
+    "java.import.maven.java.home": "/usr/lib/jvm/java-25-amazon-corretto",
+    "java.configuration.enablePreview": true,
+    "extensions.autoCheckUpdates": false,
+    "extensions.autoUpdate": false
 }
